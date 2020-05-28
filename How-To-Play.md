@@ -1,1 +1,3 @@
 Eventually, I will tell you how to play here. 
+
+SpaceTurtle is a minimalistic deck building rogue-lite clone of the popular Slay the Spire made in pure vanilla JS, HTML and CSS. In it, you play cards drawn to your hand to damage your enemy, or shield yourself from harms way.  The enemy will display to you its intention, what it will perform after you click end turn. This can range from a damaging attack, to a defensive action. After you defeat an enemy, you are presented with a choice of three cards to add to your deck. 
